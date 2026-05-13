@@ -157,7 +157,7 @@ markupsafe==3.0.3
     #   werkzeug
 mdurl==0.1.2
     # via markdown-it-py
-microsoft-kiota-abstractions==1.9.3
+microsoft-kiota-abstractions==1.9.10
     # via
     #   microsoft-kiota-authentication-azure
     #   microsoft-kiota-http
@@ -168,7 +168,7 @@ microsoft-kiota-abstractions==1.9.3
     #   msgraph-core
 microsoft-kiota-authentication-azure==1.9.3
     # via msgraph-core
-microsoft-kiota-http==1.9.3
+microsoft-kiota-http==1.9.9
     # via msgraph-core
 microsoft-kiota-serialization-form==1.9.3
     # via msgraph-sdk
@@ -398,7 +398,7 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via pydantic
-urllib3==2.6.3
+urllib3==2.7.0
     # via requests
 uvicorn==0.30.6
     # via -r requirements.in
